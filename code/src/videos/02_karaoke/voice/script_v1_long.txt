@@ -1,0 +1,12 @@
+[hook] Nasa bawat handaang Pinoy ito, pero halos walang nakakakilala sa lalaking may patent nito.
+[school] Si Roberto del Rosario ay may paaralan ng pagkanta.
+[band] Kailangan ng mga estudyante niya ng tugtog para makapag-ensayo, pero hindi kasya ang isang banda sa loob ng classroom.
+[box] Kaya gumawa siya ng kahon. Patugtugin ang kanta. Alisin ang boses. Ang estudyante na ang kakanta.
+[name] Tinawag niya itong Sing-Along System.
+[grow] Isang estudyante ang kumanta. Tapos, ang buong klase. [city] Tapos, ang bawat handaan sa buong bansa.
+[japan] Pero hindi lang siya ang may ganitong ideya. Sa Japan, isang keyboard player na si Daisuke Inoue ang nakagawa na ng sing-along machine, ilang taon bago siya.
+[credit] Ngayon, halos buong mundo, sa Japan ibinibigay ang credit.
+[patent] Pero ito ang pagkakaiba. Hindi kailanman nag-patent si Inoue. Si del Rosario, oo. Noong 1983. At muli, noong 1986.
+[court] At nang may kumpanyang nagbenta ng karaoke machine na kagaya ng sa kanya, idinemanda niya ito. Pumanig sa kanya ang korte.
+[twenty] At hindi pa siya tumigil doon. Dalawampung imbensyon ang nakapangalan sa kanya.
+[end] Kaya sa susunod na ayaw ibigay ni tito ang mic, sisihin mo ang isang music teacher na gusto lang makapag-ensayo ang mga estudyante niya.

@@ -1,0 +1,12 @@
+[hook] Nasa bawat handaang Pinoy ito, pero halos walang kilala sa Pinoy na nasa likod nito.
+[school] Si Roberto del Rosario, may paaralan ng pagkanta.
+[band] Kailangan ng tugtog ng mga estudyante, pero hindi kasya ang banda sa classroom.
+[box] Kaya gumawa siya ng kahon. Patugtugin ang kanta. Alisin ang boses. Ang estudyante ang kakanta.
+[name] Tinawag niya itong Sing-Along System.
+[grow] Isang estudyante, tapos ang buong klase. [city] Tapos, ang buong bansa.
+[japan] Pero sa Japan, nakagawa na ng sing-along machine si Daisuke Inoue, ilang taon bago siya.
+[credit] Kaya sa halos buong mundo, sa Japan napupunta ang credit.
+[patent] Pero hindi nag-patent si Inoue. Si del Rosario, oo. Noong 1983. At muli, noong 1986.
+[court] Nang may kumpanyang gumaya, idinemanda niya ito. Pumanig sa kanya ang korte.
+[twenty] Dalawampung imbensyon pa ang nakapangalan sa kanya.
+[end] Kaya sa susunod na ayaw ibigay ni tito ang mic, sisihin mo ang music teacher na gusto lang mag-ensayo ang mga estudyante niya.

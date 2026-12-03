@@ -1,0 +1,22 @@
+# dependencies / environments
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+
+# renders (large; keep them local or upload elsewhere)
+code/out/**/*.mp4
+code/out/**/*.png
+code/out/still*.png
+code/out/publish_kit/covers/raw_*.png
+
+# reference material from other creators (copyrighted: never commit)
+code/ref/rick_clips/
+code/ref/measure/*_frames/
+
+# duplicate voice audio (the render uses code/public/02_karaoke/voice.wav)
+code/src/videos/*/voice/*.wav
+
+# secrets (the ElevenLabs key lives only in the ELEVENLABS_API_KEY env var)
+.env
+.env.*
