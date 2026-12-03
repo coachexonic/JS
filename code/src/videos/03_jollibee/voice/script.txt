@@ -1,0 +1,12 @@
+[hook] Nagbukas siya ng ice cream shop, pero ayaw ng mga customer niya ng ice cream.
+[parlor] Si Tony Tan Caktiong, bente-dos anyos, bumili ng prangkisa ng ice cream sa Cubao.
+[ask] Pero ang hinahanap ng mga customer: sandwich. Mainit na pagkain. Hamburger.
+[add] Kaya nagdagdag siya. Isang sandwich. Tapos hamburger. Tapos, mas mahaba na ang pila sa burger kaysa sa ice cream.
+[drop] Kaya binitawan niya ang prangkisa, at gumawa ng sariling pangalan: Jollibee.
+[mcdo] Pero makalipas ang tatlong taon, dumating ang McDonald's. Nagbukas pa sila sa Cubao.
+[sell] Sabi ng mga kaibigan niya, "Ibenta mo na lang."
+[study] Hindi siya pumayag. Lumipad siya sa Amerika para pag-aralan sila.
+[notice] At may napansin siya: Amerikano ang lasa nila. Hindi Pinoy.
+[taste] Kaya ginawa niya ang burger para sa dila ng Pinoy. Mas malasa, medyo matamis. Dinagdagan pa ng manok at spaghetti.
+[win] Ngayon, halos kalahati ng bentahan ng burger at manok sa Pilipinas, sa Jollibee.
+[end] Kaya sa susunod na birthday party sa Jollibee, alalahanin mo: nagsimula ang lahat sa mga customer na ayaw ng ice cream.
