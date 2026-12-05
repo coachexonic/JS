@@ -10,6 +10,9 @@ vid = sys.argv[3] if len(sys.argv) > 3 else 'DxICOrDlizHfox9uSCDm'      # Ramon 
 model = sys.argv[4] if len(sys.argv) > 4 else 'eleven_v4'
 lang = sys.argv[5] if len(sys.argv) > 5 else 'auto'
 RESPELL = {'Sing-Along': 'Sing Along', 'sing-along': 'sing along'}
+# per-story respellings: <script dir>/respell.json ({"Caktiong": "Kaktyong"}) is merged in if it exists
+_rj = os.path.join(os.path.dirname(os.path.abspath(script)), 'respell.json')
+if os.path.exists(_rj): RESPELL.update(json.load(open(_rj)))
 key = os.environ['ELEVENLABS_API_KEY']
 text = re.sub(r'\s*\[[a-z0-9_]+\]\s*', ' ', open(script).read()).strip()
 # years are read in ENGLISH ("nineteen eighty-three"); the words.json keeps the digits so captions show "1983."
