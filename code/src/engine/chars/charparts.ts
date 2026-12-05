@@ -26,7 +26,7 @@ const LIMB = '#3a2a2c';                 // stick limbs (reference: dark sticks +
 const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
-  | 'roberto' | 'inoue' | 'tito' | 'tita' | 'judge' | 'paperboy' | 'student' | 'band1' | 'band2' | 'rival';
+  | 'roberto' | 'inoue' | 'tito' | 'tita' | 'judge' | 'paperboy' | 'student' | 'band1' | 'band2' | 'rival' | 'tony';
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater';
@@ -62,6 +62,7 @@ export const LOOKS: Record<Who, Look> = {
   band1: {skin: '#d9a982', hair: '#1e1612', hairStyle: 'part', outfit: 'vest', main: '#5b7fb5', second: '#5b7fb5', accent: '#f2e3c0', pants: '#2c3449', mustache: true, wide: 1.1, shoe: '#3a2620'},
   band2: {skin: '#e8c3a2', hair: '#3a2a22', hairStyle: 'slick', outfit: 'vest', main: '#f2b234', second: '#f4ead6', accent: '#b2391f', pants: '#4a3a2c', shoe: '#3a2620'},
   rival: {skin: '#e8c3a2', hair: '#1e1612', hairStyle: 'slick', outfit: 'suit', main: '#5a5866', second: '#f4ead6', accent: '#b2391f', pants: '#3a3a48', shoe: '#1a1618'},
+  tony: {skin: '#e3b896', hair: '#1e1612', hairStyle: 'slick', outfit: 'vest', main: '#fbf6ea', second: '#fbf6ea', accent: '#c8432a', pants: '#2c3449', shoe: '#2a1d1a'},   // 03: young founder, white shirt, red accent
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -93,6 +94,7 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   band1:      {w: 1.05, h: 0.97, jaw: 0.12, sq: 2.45, sk: 0.02, lean: 0.0, tilt: 0.0},       // squarish
   band2:      {w: 1.0, h: 0.99, jaw: -0.02, sq: 2.15, sk: -0.03, lean: 0.014, tilt: 0.0},    // ball
   rival:      {w: 0.98, h: 1.0, jaw: -0.05, sq: 2.3, sk: 0.02, lean: -0.014, tilt: 0.0},     // narrow, sly
+  tony:       {w: 1.0, h: 0.99, jaw: -0.02, sq: 2.15, sk: 0.03, lean: -0.012, tilt: 0.0},     // ball, eager young founder
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
